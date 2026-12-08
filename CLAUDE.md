@@ -33,6 +33,22 @@ access through a scoped tool may be allowed. -->
 
 <!-- The principles every change is held to, for this repo's kind of work. -->
 
+1. **The template proposes; each repo decides.** Every repo owns every one of
+   its files, those that started as template copies included, and keeps
+   changing them as its process evolves. A process is defaults plus the
+   exceptions a repo needs, because no single process fits every kind of
+   work. The template's job is to spread practice, not to enforce it: a
+   practice that proves itself in one repo moves up here, and from here it is
+   offered to the others, which adopt, adapt or decline it.
+
+   So a change moves up from a session in this repo, and down from a session
+   in each receiving repo, because that repo knows best how the change lands
+   there. A difference between a repo and the template is not drift to
+   correct. A deliberate override is the repo's decision, changed while working
+   on that repo, never while syncing. A template change the repo declined is a
+   decision too, and each sync reconsiders it in light of what has been
+   learned since.
+
 ## Commands
 
 <!-- Build, test, and run what CI runs, locally. Name the subagent in
