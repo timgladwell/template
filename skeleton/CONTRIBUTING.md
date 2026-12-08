@@ -4,10 +4,11 @@ Where each kind of information lives, and how work moves through issues,
 branches, pull requests and commits. This applies to people and to Claude Code
 alike.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #14): a first draft, written from the
-survey of Tim's repos (the rule catalogue on #1). Expect the per-repo reviews
-(#2 to #7) to rewrite parts of it. Retire this tag when the first repo adopts
-the template. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a first
+draft, written from the survey of Tim's repos (the rule catalogue on
+timgladwell/template#1). Expect the per-repo reviews (timgladwell/template#2
+to #7) to rewrite parts of it. Retire this tag when the first repo adopts the
+template. -->
 
 ## The rule
 
@@ -83,8 +84,9 @@ them, because an import loads the whole file into every session. A link is
 followed when its trigger applies. The same goes for any doc: say when to read
 what it links.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #10): whether CLAUDE.md imports this
-file whole, or links its sections on demand, is decided in #10. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#10): whether
+CLAUDE.md imports this file whole, or links its sections on demand, is decided
+in timgladwell/template#10. -->
 
 Anything tied to specific code is a comment on that code instead. Incident
 stories are issues.
@@ -310,8 +312,9 @@ on each other.
 - **Check out a remote branch by its real name** (`git switch <branch>` after a
   fetch), so it tracks its upstream and a push lands where it should.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #15): whether and when PRs may be
-stacked, given commit signing, is open in #15. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#15): whether
+and when PRs may be stacked, given commit signing, is open in
+timgladwell/template#15. -->
 
 ## Checks
 

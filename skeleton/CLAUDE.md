@@ -9,19 +9,16 @@ branches, PRs and commits:
 
 @CONTRIBUTING.md
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #14): a first-draft skeleton. A repo
-created from this template replaces each section's comment with its own
-content, and deletes sections it doesn't need. Whether CONTRIBUTING.md stays a
-whole-file import is decided in #10. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a
+first-draft starter from timgladwell/template (skeleton/). Replace each
+section's comment with this repo's own content, and delete sections it doesn't
+need. Whether CONTRIBUTING.md stays a whole-file import is decided in
+timgladwell/template#10. -->
 
 ## Purpose
 
 <!-- What this repo is for, its kind of work (product, infrastructure, website,
 ...) and anything about its users that shapes every change. -->
-
-This repo holds the development process, conventions and repository settings
-common to Tim's repos. Repos adopt it, and changes that prove common in a repo
-move back up to it (#1).
 
 ## Boundaries
 
@@ -32,22 +29,6 @@ access through a scoped tool may be allowed. -->
 ## Principles
 
 <!-- The principles every change is held to, for this repo's kind of work. -->
-
-1. **The template proposes; each repo decides.** Every repo owns every one of
-   its files, those that started as template copies included, and keeps
-   changing them as its process evolves. A process is defaults plus the
-   exceptions a repo needs, because no single process fits every kind of
-   work. The template's job is to spread practice, not to enforce it: a
-   practice that proves itself in one repo moves up here, and from here it is
-   offered to the others, which adopt, adapt or decline it.
-
-   So a change moves up from a session in this repo, and down from a session
-   in each receiving repo, because that repo knows best how the change lands
-   there. A difference between a repo and the template is not drift to
-   correct. A deliberate override is the repo's decision, changed while working
-   on that repo, never while syncing. A template change the repo declined is a
-   decision too, and each sync reconsiders it in light of what has been
-   learned since.
 
 ## Commands
 
