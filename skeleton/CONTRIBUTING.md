@@ -268,6 +268,9 @@ is where that is learned and recorded. Analysis results and work discovered
 along the way go in issues, and the PR links them. Review replies answer the
 review point.
 
+- **PRs are squash-merged.** `main` gets one commit per PR, titled by the PR
+  with its number, and with the branch's commit messages as its body. The full
+  reasoning stays on the PR, which the number leads to.
 - **Open a draft PR for work in progress, by default.** It records what the
   branch is for and keeps it from being forgotten. Closing a draft is cheap.
 - **A fix links back to the PRs behind it**: the PR that caused the regression,
@@ -280,12 +283,14 @@ review point.
 
 ## Commits
 
-Changes are reviewed commit by commit, so each commit is whole on its own and
+Changes are reviewed commit by commit on the branch, before the PR is
+squashed into one commit on `main`. Each commit is whole on its own and
 describes the change, not the session that produced it.
 
 - **One logical change per commit**, each one building and passing its checks.
 - **Move, then change.** A file move is its own rename-only commit, with
-  content edits in the next, so `git log --follow` and blame keep working.
+  content edits in the next, so the reviewer sees the move apart from the
+  edit.
 - **A change and the docs it makes true are one commit.** A doc found wrong
   for an unrelated reason is fixed in its own commit.
 - **Regroup an investigative branch before review**, by the role each change
