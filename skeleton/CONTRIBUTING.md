@@ -293,6 +293,9 @@ squashed into one commit on `main`. Each commit is whole on its own and
 describes the change, not the session that produced it.
 
 - **One logical change per commit**, each one building and passing its checks.
+  A logical change is one purpose, which may take several edits.
+- **A commit message summarises the change.** It doesn't restate the diff or
+  the PR body; an edit that explains itself needs no more than its summary.
 - **Move, then change.** A file move is its own rename-only commit, with
   content edits in the next, so the reviewer sees the move apart from the
   edit.
