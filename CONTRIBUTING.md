@@ -4,10 +4,11 @@ Where each kind of information lives, and how work moves through issues,
 branches, pull requests and commits. This applies to people and to Claude Code
 alike.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #14): a first draft, written from the
-survey of Tim's repos (the rule catalogue on #1). Expect the per-repo reviews
-(#2 to #7) to rewrite parts of it. Retire this tag when the first repo adopts
-the template. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a first
+draft, written from the survey of Tim's repos (the rule catalogue on
+timgladwell/template#1). Expect the per-repo reviews (timgladwell/template#2
+to #7) to rewrite parts of it. Retire this tag when the first repo adopts the
+template. -->
 
 ## The rule
 
@@ -83,8 +84,9 @@ them, because an import loads the whole file into every session. A link is
 followed when its trigger applies. The same goes for any doc: say when to read
 what it links.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #10): whether CLAUDE.md imports this
-file whole, or links its sections on demand, is decided in #10. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#10): whether
+CLAUDE.md imports this file whole, or links its sections on demand, is decided
+in timgladwell/template#10. -->
 
 Anything tied to specific code is a comment on that code instead. Incident
 stories are issues.
@@ -266,6 +268,9 @@ is where that is learned and recorded. Analysis results and work discovered
 along the way go in issues, and the PR links them. Review replies answer the
 review point.
 
+- **PRs are squash-merged.** `main` gets one commit per PR, titled by the PR
+  with its number, and with the branch's commit messages as its body. The full
+  reasoning stays on the PR, which the number leads to.
 - **Open a draft PR for work in progress, by default.** It records what the
   branch is for and keeps it from being forgotten. Closing a draft is cheap.
 - **A fix links back to the PRs behind it**: the PR that caused the regression,
@@ -275,15 +280,22 @@ review point.
   something, the PR records that the deploy succeeded and what was checked, so
   "make sure production survived it" is evidence rather than a reminder. A
   repo that ships only code has nothing to record beyond its CI gates.
+- **A change to a file that came from the template says why, in its PR.** The
+  PR body carries a `## Template change` section: the gap and how it showed
+  up, how the change closes it, and whether it is specific to this repo or
+  might suit every repo. The procedure is a
+  [runbook](docs/runbooks/change-a-template-derived-file.md).
 
 ## Commits
 
-Changes are reviewed commit by commit, so each commit is whole on its own and
+Changes are reviewed commit by commit on the branch, before the PR is
+squashed into one commit on `main`. Each commit is whole on its own and
 describes the change, not the session that produced it.
 
 - **One logical change per commit**, each one building and passing its checks.
 - **Move, then change.** A file move is its own rename-only commit, with
-  content edits in the next, so `git log --follow` and blame keep working.
+  content edits in the next, so the reviewer sees the move apart from the
+  edit.
 - **A change and the docs it makes true are one commit.** A doc found wrong
   for an unrelated reason is fixed in its own commit.
 - **Regroup an investigative branch before review**, by the role each change
@@ -310,8 +322,9 @@ on each other.
 - **Check out a remote branch by its real name** (`git switch <branch>` after a
   fetch), so it tracks its upstream and a push lands where it should.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: #15): whether and when PRs may be
-stacked, given commit signing, is open in #15. -->
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#15): whether
+and when PRs may be stacked, given commit signing, is open in
+timgladwell/template#15. -->
 
 ## Checks
 
