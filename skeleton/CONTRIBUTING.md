@@ -280,6 +280,11 @@ review point.
   something, the PR records that the deploy succeeded and what was checked, so
   "make sure production survived it" is evidence rather than a reminder. A
   repo that ships only code has nothing to record beyond its CI gates.
+- **A change to a file that came from the template says why, in its PR.** The
+  PR body carries a `## Template change` section: the gap and how it showed
+  up, how the change closes it, and whether it is specific to this repo or
+  might suit every repo. The procedure is a
+  [runbook](docs/runbooks/change-a-template-derived-file.md).
 
 ## Commits
 
