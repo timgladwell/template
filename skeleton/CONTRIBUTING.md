@@ -7,8 +7,8 @@ alike.
 <!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a first
 draft, written from the survey of Tim's repos (the rule catalogue on
 timgladwell/template#1). Expect the per-repo reviews (timgladwell/template#2
-to #7) to rewrite parts of it. Retire this tag when the first repo adopts the
-template. -->
+to #7) to rewrite parts of it. Retire this tag when the first repo other than
+timgladwell/template adopts the template. -->
 
 ## The rule
 
