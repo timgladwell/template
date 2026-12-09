@@ -17,6 +17,7 @@ Keeping the system healthy: upgrades, audits, sizing.
 
 | Runbook | For |
 | --- | --- |
+| [Change a template-derived file](runbooks/change-a-template-derived-file.md) | Changing a file this repo copied from the template |
 
 ## Provisioning
 
