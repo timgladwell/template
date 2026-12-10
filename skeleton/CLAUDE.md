@@ -9,7 +9,7 @@ branches, PRs and commits:
 
 @CONTRIBUTING.md
 
-<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#1): a
 first-draft starter from timgladwell/template (skeleton/). Replace each
 section's comment with this repo's own content, and delete sections it doesn't
 need. Whether CONTRIBUTING.md stays a whole-file import is decided in
