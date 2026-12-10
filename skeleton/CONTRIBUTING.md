@@ -7,8 +7,8 @@ alike.
 <!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a first
 draft, written from the survey of Tim's repos (the rule catalogue on
 timgladwell/template#1). Expect the per-repo reviews (timgladwell/template#2
-to #7) to rewrite parts of it. Retire this tag when the first repo adopts the
-template. -->
+to #7) to rewrite parts of it. Retire this tag when the first repo other than
+timgladwell/template adopts the template. -->
 
 ## The rule
 
@@ -293,6 +293,9 @@ squashed into one commit on `main`. Each commit is whole on its own and
 describes the change, not the session that produced it.
 
 - **One logical change per commit**, each one building and passing its checks.
+  A logical change is one purpose, which may take several edits.
+- **A commit message summarises the change.** It doesn't restate the diff or
+  the PR body; an edit that explains itself needs no more than its summary.
 - **Move, then change.** A file move is its own rename-only commit, with
   content edits in the next, so the reviewer sees the move apart from the
   edit.
