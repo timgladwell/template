@@ -4,7 +4,7 @@ Where each kind of information lives, and how work moves through issues,
 branches, pull requests and commits. This applies to people and to Claude Code
 alike.
 
-<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#14): a first
+<!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#1): a first
 draft, written from the survey of Tim's repos (the rule catalogue on
 timgladwell/template#1). Expect the per-repo reviews (timgladwell/template#2
 to #7) to rewrite parts of it. Retire this tag when the first repo other than
