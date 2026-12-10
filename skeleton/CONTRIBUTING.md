@@ -319,9 +319,9 @@ on each other.
   branch.
 - **Each Claude session starts in a worktree of its own**, with
   `claude -w <name>`, and moves between branches inside it, committing before
-  each switch. Starting there, rather than switching partway through, is what
-  loads the branch's own `CLAUDE.md`. The worktree is removed on exit once its
-  work is pushed.
+  each switch. Starting there, rather than switching partway through, loads the
+  instructions as they are on `origin/main`, not whatever state the main
+  checkout is in. The worktree is removed on exit once its work is pushed.
 - **Worktrees go in a sibling directory**: `<repo>/` beside
   `<repo>.worktrees/<name>`. Tim's Claude Code hooks (timgladwell/dotfiles)
   put `claude -w` and subagent worktrees there; nothing removes a subagent's
