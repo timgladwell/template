@@ -314,10 +314,19 @@ on each other.
 
 - **Branch from `origin/main` right after a fetch**, never from a local `main`
   that can go stale, and never from another feature branch.
-- **One worktree per parallel stream of work**, likely one per parent issue,
-  in a sibling directory: `<repo>/` beside `<repo>.worktrees/<branch>`. Never
-  nest a worktree inside the repo: it puts git checkouts inside a git repo, and
-  tools that walk the tree see the code twice.
+- **The main checkout is the person's.** Claude may read from it, but works
+  there only when asked, such as to help with work already under way on its
+  branch.
+- **Each Claude session starts in a worktree of its own**, with
+  `claude -w <name>`, and moves between branches inside it, committing before
+  each switch. Starting there, rather than switching partway through, is what
+  loads the branch's own `CLAUDE.md`. The worktree is removed on exit once its
+  work is pushed.
+- **Worktrees go in a sibling directory**: `<repo>/` beside
+  `<repo>.worktrees/<name>`. Tim's Claude Code hooks (timgladwell/dotfiles)
+  put `claude -w` and subagent worktrees there; nothing removes a subagent's
+  yet (timgladwell/dotfiles#76). Never nest a worktree inside the repo: tools
+  that walk the tree, such as `find`, see the code twice.
 - **Never `git stash`.** The stash is one stack shared by every worktree,
   invisible in status, and one session can pop another's work. Commit work in
   progress on its branch instead.
