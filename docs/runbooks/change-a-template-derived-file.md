@@ -13,6 +13,9 @@ why it departs from the template.
   <!-- TEMPORARY(until: 2027-02-28, issue: timgladwell/template#9): until a
   repo records which template version it last synced, the template's
   skeleton/ is the only list of which files came from it. -->
+- **This changes the template's own text.** Filling in a starter, such as
+  replacing `CLAUDE.md`'s placeholder comments with this repo's content, is
+  using it as intended, and needs none of this.
 - **This is not a sync.** Taking in a template update is a separate procedure
   (timgladwell/template#9), and doesn't change this repo's own departures.
 
